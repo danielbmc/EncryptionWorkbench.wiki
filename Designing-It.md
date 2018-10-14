@@ -2,32 +2,32 @@
 I am going to show the pseudo code for each type of encryption, Reversal, Substitution and Composite encryptions below.
 
 ## Reversal Encryption
-`Retrieve input from the user`
-`Convert string to a character array`
-`Reverse the sequence of elements in the array`
-`Convert back to a string`
-`Display to the user`
+`Retrieve input from the user
+Convert string to a character array
+Reverse the sequence of elements in the array
+Convert back to a string
+Display to the user`
 
 ## Substitution Encryption
-`Get the user’s input`
-`Create a dictionary which will contain the substitution details`
-`Set the key to the alphabet and the pair to the alphabet shifted by three places`
-`For each character in the user’s input:`
-	        `Find the shifted pair associated with the letter and replace it`
-`Output the final substituted string to the user`
+`Get the user’s input
+Create a dictionary which will contain the substitution details
+Set the key to the alphabet and the pair to the alphabet shifted by three places
+For each character in the user’s input:
+	        Find the shifted pair associated with the letter and replace it
+Output the final substituted string to the user`
 
 
 ## Combination Encryption
-`Get the user’s input`
-`Create a dictionary which will contain the substitution details`
-`Set the key to the alphabet and the pair to the alphabet shifted by three places`
-`For each character in the user’s input:`
-	        `Find the shifted pair associated with the letter and replace it`
-`Save the final substituted string in a variable for later use`
-`Convert string to a character array`
-`Reverse the sequence of elements in the array`
-`Convert back to a string`
-`Display to the user`
+`Get the user’s input
+Create a dictionary which will contain the substitution details
+Set the key to the alphabet and the pair to the alphabet shifted by three places
+For each character in the user’s input:
+	        Find the shifted pair associated with the letter and replace it
+Save the final substituted string in a variable for later use
+Convert string to a character array
+Reverse the sequence of elements in the array
+Convert back to a string
+Display to the user`
 
 # User Interface Design
 
